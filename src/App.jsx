@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Menu, X, Shield, TrendingUp, Users, FileText, Lock, ChevronRight, Mail, Phone, MapPin, BarChart3, PieChart, Briefcase, CheckCircle, ArrowRight, Globe } from 'lucide-react';
 
 const App = () => {
